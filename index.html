@@ -15,7 +15,7 @@ a{color:inherit}
 .top .wrap{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
 .brand{font-weight:600;font-size:18px;letter-spacing:-.01em;text-decoration:none}
 .top nav{display:flex;gap:28px}.top nav a{text-decoration:none;color:var(--sub);font-size:16px}.top nav a:hover{color:var(--ink)}
-.herob{position:relative;height:69px;margin-top:-69px}#waves{position:absolute;left:0;top:0;width:100%;height:270px;pointer-events:none}
+.herob{position:relative;height:69px;margin-top:-69px}#waves{position:absolute;left:0;top:-40px;width:100%;height:440px;pointer-events:none}
 #tokens{border-top:0;position:relative;padding-top:77px}
 h2 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em}
 section.s{border-top:1px solid var(--line);padding:64px 0 24px;scroll-margin-top:69px}
@@ -206,7 +206,7 @@ document.getElementById('edge-rows').innerHTML=EDGE.map(function(r){
 					ctx.clearRect(0, 0, W, H);
 					var ph = t * 0.55,
 						sx = W / 720,
-						sy = H / 470;
+						sy = 270 / 470;
 					ctx.lineWidth = 1.2;
 					ctx.lineCap = 'round';
 					ctx.strokeStyle = '#d9d9dd';
