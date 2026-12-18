@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64" height="48" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="LightThumb 1" clip-path="url(#clip0_0_38)">
+<path id="Vector" d="M61 0.5H3C1.61929 0.5 0.5 1.61929 0.5 3V45C0.5 46.3807 1.61929 47.5 3 47.5H61C62.3807 47.5 63.5 46.3807 63.5 45V3C63.5 1.61929 62.3807 0.5 61 0.5Z" fill="white"/>
+<path id="Vector_2" d="M59 3H53C52.4477 3 52 3.44772 52 4C52 4.55228 52.4477 5 53 5H59C59.5523 5 60 4.55228 60 4C60 3.44772 59.5523 3 59 3Z" fill="#0C66E4"/>
+<path id="Vector_3" d="M12 3H6C5.44772 3 5 3.44772 5 4C5 4.55228 5.44772 5 6 5H12C12.5523 5 13 4.55228 13 4C13 3.44772 12.5523 3 12 3Z" fill="#DCDFE4"/>
+<path id="Vector_4" d="M22 3H16C15.4477 3 15 3.44772 15 4C15 4.55228 15.4477 5 16 5H22C22.5523 5 23 4.55228 23 4C23 3.44772 22.5523 3 22 3Z" fill="#DCDFE4"/>
+<path id="Vector_5" d="M32 3H26C25.4477 3 25 3.44772 25 4C25 4.55228 25.4477 5 26 5H32C32.5523 5 33 4.55228 33 4C33 3.44772 32.5523 3 32 3Z" fill="#DCDFE4"/>
+<path id="Vector_6" d="M3 0.5H61C62.3807 0.5 63.5 1.61929 63.5 3V45C63.5 46.3807 62.3807 47.5 61 47.5H3C1.61929 47.5 0.5 46.3807 0.5 45V3C0.5 1.61929 1.61929 0.5 3 0.5Z" stroke="#DCDFE4"/>
+<rect id="Rectangle 4349" x="5" y="16" width="54" height="27" rx="2" fill="#DCDFE4"/>
+<path id="Vector_7" d="M29 27.872C29 27.21 29.7578 26.7901 30.3776 27.1087L34.5175 29.2367C35.1608 29.5674 35.1608 30.4326 34.5175 30.7633L30.3776 32.8913C29.7578 33.2099 29 32.79 29 32.128V27.872Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+<rect id="Rectangle 4350" x="5" y="11" width="19" height="2" rx="1" fill="#DCDFE4"/>
+</g>
+<defs>
+<clipPath id="clip0_0_38">
+<rect width="64" height="48" fill="white"/>
+</clipPath>
+</defs>
+</svg>

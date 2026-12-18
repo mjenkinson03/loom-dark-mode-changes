@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64" height="48" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="LightThumb">
+<path id="Vector" d="M62 0.5L33.0004 0C33 1.5 33.0001 1.11929 33.0001 2.5V44.5L33 47H61.8095C62.467 47 63 45.8807 63 44.5V2.5C63 1.11929 62.6575 0.5 62 0.5Z" fill="white"/>
+<path id="Vector_2" d="M59 3H53C52.4477 3 52 3.44772 52 4C52 4.55228 52.4477 5 53 5H59C59.5523 5 60 4.55228 60 4C60 3.44772 59.5523 3 59 3Z" fill="#0C66E4"/>
+<path id="Vector_3" d="M34.0004 3H4.00037C4 4 4 3.44772 4 4C4 4.55228 4 4.5 4.00037 5H34.0004C34.5527 5 35.0004 4.55228 35.0004 4C35.0004 3.44772 34.5527 3 34.0004 3Z" fill="#DCDFE4"/>
+<path id="Vector_4" d="M33 0.5H61C62.3807 0.5 63.5 1.61929 63.5 3V45C63.5 46.3807 62.3807 47.5 61 47.5H33" stroke="#DCDFE4"/>
+<path id="Union" d="M63 8H33V7H63V8Z" fill="#DCDFE4"/>
+<path id="Rectangle 4349" d="M59 18C59 16.8954 58.1046 16 57 16H33V43H57C58.1046 43 59 42.1046 59 41V18Z" fill="#DCDFE4"/>
+<path id="Vector_5" d="M34.5175 29.2366C35.1608 29.5673 35.1608 30.4325 34.5175 30.7632L32.4476 31.8272V28.1726L34.5175 29.2366Z" fill="white"/>
+</g>
+</svg>
